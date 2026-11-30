@@ -300,7 +300,7 @@ export default function App() {
         </div>
         <table>
           <thead>
-            <tr><th>{groupBy === 'repo' ? 'Repo' : 'Org'}</th><th>PRs</th><th>Open</th><th>Reviewed, not approved</th><th>Approved, waiting to merge</th><th>Merged</th>
+            <tr><th>{groupBy === 'repo' ? 'Repo' : 'Org'}</th><th>PRs</th><th>Open PRs</th><th>Reviewed, not approved</th><th>Approved, waiting to merge</th><th>Merged</th>
               <th>Merge rate</th><th>Avg days to merge</th><th>Issues</th></tr>
           </thead>
           <tbody>
