@@ -71,7 +71,7 @@ export function breakdown(items, key) {
   for (const i of items) {
     const s = (g[key(i)] ||= { name: key(i), issues: 0, prs: 0, merged: 0, reviewed: 0, approved: 0, open: 0, mergeDays: 0 })
     if (i.type === 'pr') s.prs++; else s.issues++
-    if (i.state === 'open') s.open++
+    if (i.type === 'pr' && i.state === 'open') s.open++
     if (i.approved && !i.merged) s.approved++
     if (i.reviewed && !i.merged) s.reviewed++
     if (i.merged) { s.merged++; s.mergeDays += daysBetween(i.created, i.merged) }
