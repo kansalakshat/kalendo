@@ -285,8 +285,8 @@ export default function App() {
       <section className="stats">
         <div><b>{visible.filter((i) => i.type === 'issue').length}</b> issues</div>
         <div><b>{prs.length}</b> PRs</div>
-        <div><b>{prs.filter((i) => i.approved && !i.merged).length}</b> approved, waiting to merge</div>
         <div><b>{merged.length}</b> merged</div>
+        <div><b>{prs.filter((i) => i.approved && !i.merged).length}</b> approved</div>
         <div><b>{prs.length ? Math.round((merged.length / prs.length) * 100) : 0}%</b> merge rate</div>
         <div><b>{avgMerge}</b> avg days to merge</div>
         <div><b>{visible.filter((i) => meta[i.id]?.discord === 'waiting').length}</b> waiting on Discord</div>
